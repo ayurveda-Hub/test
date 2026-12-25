@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bull Power — Offer Page</title>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', 'YOUR_PIXEL_ID');
+fbq('track', 'PageView');
+</script>
+<noscript>
+  <img height="1" width="1" style="display:none"
+       src="https://www.facebook.com/tr?id=YOUR_PIXEL_ID&ev=PageView&noscript=1" />
+</noscript>
+<!-- End Meta Pixel Code -->
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    html { scroll-behavior: smooth; }
+    body { background: #09090b; color: #fff; padding-top: 44px; padding-bottom: 72px; }
+
+    /* Always-visible top call strip */
+    .sticky-top {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      background: linear-gradient(90deg, #3b0707, #7f1d1d, #3b0707);
+      text-align: center; padding: 10px 12px; font-weight: 800; font-size: 16px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.6);
+    }
+    .sticky-top a { color: #fff; text-decoration: none; display: block; }
+
+    /* Always-visible bottom ORDER NOW bar */
+    .sticky-bottom {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 1000;
+      background: #facc15; border-top: 2px solid #09090b; padding: 9px 12px;
+      box-shadow: 0 -4px 14px rgba(0,0,0,0.55);
+    }
+    .sticky-bottom a {
+      display: block; text-align: center; color: #09090b; text-decoration: none;
+      font-weight: 900; font-size: 18px; letter-spacing: 0.5px;
+    }
+
+    .wrap { max-width: 520px; margin: 0 auto; background: #facc15; color: #09090b; }
+    .pad { padding: 16px 14px; }
+    .product-hero { width: 100%; display: block; background: #141417; }
+    .tag-10x { text-align: center; font-size: 34px; font-weight: 900; font-style: italic; color: #dc2626; padding: 10px 8px 14px; }
+
+    .price-card {
+      background: #09090b; color: #fff; border: 2px dashed #facc15;
+      border-radius: 14px; padding: 16px; margin: 0 12px 16px; text-align: center;
+    }
+    .mrp { color: #ef4444; font-size: 22px; font-weight: 800; text-decoration: line-through; margin-bottom: 6px; }
+    .offer { color: #facc15; font-size: 28px; font-weight: 900; }
+
+    .call-pill {
+      display: block; margin: 14px auto; width: calc(100% - 24px);
+      background: #facc15; color: #09090b; border: 3px solid #dc2626; border-radius: 12px;
+      text-align: center; text-decoration: none; font-weight: 900; font-size: 24px; padding: 10px 14px;
+      box-shadow: 0 4px 0 #991b1b;
+    }
+
+    .dark-section { background: #09090b; color: #fff; padding: 20px 14px; }
+    .heading-yellow { text-align: center; color: #facc15; font-size: 26px; font-weight: 900; font-style: italic; margin-bottom: 14px; line-height: 1.2; }
+    .check-list { list-style: none; font-size: 20px; font-weight: 700; }
+    .check-list li { padding: 10px 4px; border-bottom: 1px solid #27272a; }
+    .check-list li::before { content: "✔ "; color: #22c55e; font-weight: 900; margin-right: 6px; }
+
+    .trust-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; padding: 14px 10px; background: #facc15; }
+    .trust-box { background: #09090b; color: #fff; border: 2px dashed #09090b; border-radius: 10px; padding: 10px 6px; text-align: center; font-weight: 800; font-size: 13px; line-height: 1.25; }
+
+    .review-card { background: #fff; color: #111827; border-radius: 12px; padding: 14px; margin: 12px; box-shadow: 0 3px 10px rgba(0,0,0,0.2); }
+    .review-head { font-weight: 800; font-size: 15px; margin-bottom: 6px; }
+    .review-head span { display: block; font-size: 12px; color: #6b7280; font-weight: 600; }
+    .review-body { font-size: 15px; line-height: 1.45; }
+
+    .form-wrap { background: #09090b; padding: 18px 12px; }
+    .form-box { background: #fff; color: #111827; border: 4px solid #16a34a; border-radius: 18px; padding: 20px 16px; }
+    .form-box label { display: block; font-weight: 800; font-size: 16px; margin-bottom: 6px; }
+    .form-box input, .form-box textarea {
+      width: 100%; padding: 12px; border: 1.5px solid #9ca3af; border-radius: 10px;
+      font-size: 16px; margin-bottom: 14px; color: #111827; background: #fff;
+    }
+    .phone-row { display: flex; gap: 8px; margin-bottom: 14px; }
+    .phone-prefix { background: #1f2937; color: #fff; font-weight: 800; padding: 0 14px; border-radius: 10px; display: flex; align-items: center; }
+    .phone-row input { margin-bottom: 0; }
+    .submit-btn {
+      width: 100%; background: #facc15; color: #09090b; border: none; border-radius: 999px;
+      padding: 15px; font-size: 19px; font-weight: 900; cursor: pointer;
+      box-shadow: 0 6px 18px rgba(250, 204, 21, 0.35);
+    }
+    .safe-note { text-align: center; font-size: 13px; color: #374151; font-weight: 700; margin-top: 12px; }
+
+    .footer-meta { text-align: center; padding: 22px 14px; font-size: 12px; border-top: 2px dotted #09090b; line-height: 1.6; }
+ 
+  .after-hero {
+  background: #facc15;
+  padding: 14px 12px 10px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.pulse-order-btn {
+  display: block;
+  width: 100%;
+  background: linear-gradient(180deg, #fde047 0%, #eab308 100%);
+  color: #09090b;
+  border: 3px solid #dc2626;
+  border-radius: 999px;
+  padding: 13px 18px;
+  font-size: 26px;
+  font-weight: 900;
+  text-decoration: none;
+  box-shadow: 0 5px 0 #991b1b;
+  animation: orderPulse 1.35s ease-in-out infinite;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes orderPulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.045);
+  }
+}
+
+.hero-subtext {
+  margin: 14px auto 12px;
+  color: #09090b;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.32;
+}
+
+.call-pill-btn {
+  display: block;
+  width: 100%;
+  background: linear-gradient(180deg, #fde047 0%, #f59e0b 100%);
+  color: #09090b;
+  border: 3px solid #dc2626;
+  border-radius: 14px;
+  padding: 10px 14px;
+  font-size: 26px;
+  font-weight: 900;
+  text-decoration: none;
+  box-shadow: 0 4px 0 #991b1b;
+}
+
+.mobile-fit-media {
+  width: 100%;
+  margin: 12px 0;
+  background: #09090b;
+  overflow: hidden;
+}
+
+.mobile-fit-media img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+.checklist-section {
+  background: #facc15;
+  padding: 14px 12px 18px;
+}
+
+.checklist-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.checklist-item:last-child {
+  margin-bottom: 0;
+}
+
+.tick-circle {
+  flex: 0 0 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #16a34a;
+  color: #ffffff;
+  font-size: 38px;
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.tick-label {
+  color: #09090b;
+  font-size: 28px;
+  font-weight: 900;
+  line-height: 1.12;
+}
+
+    .ing-showcase {
+  background: #111114;
+  padding: 18px 12px;
+  border-top: 3px solid #facc15;
+  border-bottom: 3px solid #facc15;
+}
+
+.ing-heading {
+  color: #facc15;
+  text-align: center;
+  font-size: 22px;
+  font-weight: 900;
+  letter-spacing: 0.4px;
+  margin-bottom: 14px;
+}
+
+.ing-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: linear-gradient(145deg, #1b1b22, #121217);
+  border: 1px solid rgba(250, 204, 21, 0.35);
+  border-left: 5px solid #facc15;
+  border-radius: 14px;
+  padding: 12px;
+  margin-bottom: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+.ing-card:last-child {
+  margin-bottom: 0;
+}
+
+.ing-thumb {
+  flex: 0 0 68px;
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #facc15;
+  background: #09090b;
+}
+
+.ing-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.ing-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 5px;
+}
+
+.ing-name {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.ing-tag {
+  background: rgba(250, 204, 21, 0.16);
+  color: #facc15;
+  border: 1px solid rgba(250, 204, 21, 0.45);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.ing-desc {
+  color: #d4d4d8;
+  font-size: 13.5px;
+  line-height: 1.4;
+}
+
+    .story-blocks {
+  background: #09090b;
+  padding: 16px 12px 18px;
+}
+
+.story-card {
+  margin-bottom: 16px;
+}
+
+.story-title {
+  color: #ffffff;
+  text-align: center;
+  font-size: 24px;
+  font-weight: 900;
+  line-height: 1.25;
+  margin-bottom: 10px;
+}
+
+.story-img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 2px solid rgba(250, 204, 21, 0.45);
+  background: #141417;
+}
+    
+.women-expect-section {
+  background: #09090b;
+  padding: 18px 0 0;
+}
+
+.power-10x {
+  color: #ef4444;
+  text-align: center;
+  font-size: 42px;
+  font-weight: 900;
+  font-style: italic;
+  line-height: 1.1;
+  margin-bottom: 14px;
+}
+
+.expect-pill {
+  margin: 0 12px 18px;
+  padding: 14px 16px;
+  text-align: center;
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 800;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #27272a, #09090b);
+  border: 1px solid #3f3f46;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.65);
+}
+
+.expect-list {
+  padding: 4px 14px 20px;
+}
+
+.expect-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.expect-row:last-child {
+  margin-bottom: 0;
+}
+
+.expect-icon {
+  flex: 0 0 58px;
+  height: 58px;
+  border-radius: 14px;
+  background: #18181b;
+  border: 1px solid rgba(250, 204, 21, 0.4);
+  color: #ffffff;
+  font-size: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.expect-text {
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.research-wrap {
+  background: #facc15;
+  padding: 16px 12px 14px;
+}
+
+.research-box {
+  border: 3px dotted #09090b;
+  padding: 18px 14px;
+  text-align: center;
+  color: #09090b;
+  font-size: 23px;
+  font-weight: 800;
+  line-height: 1.32;
+  margin-bottom: 16px;
+}
+
+.benefits-heading {
+  margin-top: 14px;
+  text-align: center;
+  color: #dc2626;
+  font-size: 36px;
+  font-weight: 900;
+  line-height: 1.15;
+}
+
+.benefits-italic {
+  font-style: italic;
+}
+
+    .formula-benefits {
+  background: #09090b;
+  padding-bottom: 18px;
+}
+
+.formula-benefits-title {
+  background: #facc15;
+  color: #dc2626;
+  text-align: center;
+  font-size: 32px;
+  font-weight: 900;
+  line-height: 1.18;
+  padding: 16px 12px;
+  margin-bottom: 14px;
+}
+
+.formula-italic {
+  font-style: italic;
+}
+
+.formula-benefits-list {
+  list-style: none;
+  padding: 0 14px;
+}
+
+.formula-benefit-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.25;
+  padding: 12px 4px;
+  border-bottom: 1px solid #27272a;
+}
+
+.formula-benefit-item:last-child {
+  border-bottom: none;
+}
+
+.formula-check {
+  flex: 0 0 36px;
+  color: #22c55e;
+  font-size: 36px;
+  font-weight: 900;
+  line-height: 1;
+  text-align: center;
+}
+
+    .after-benefits-media {
+  width: 100%;
+  background: #09090b;
+  padding: 12px;
+  overflow: hidden;
+}
+
+.after-benefits-img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 2px solid rgba(250, 204, 21, 0.45);
+}
+
+    .herbs-callout-section {
+  background: #facc15;
+  padding: 16px 12px 18px;
+}
+
+.herbs-black-pill {
+  background: linear-gradient(180deg, #18181b, #09090b);
+  color: #ffffff;
+  text-align: center;
+  font-size: 26px;
+  font-weight: 900;
+  line-height: 1.2;
+  padding: 14px 16px;
+  border-radius: 16px;
+  border: 1px solid #3f3f46;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+  margin-bottom: 14px;
+}
+
+.herbs-banner-box {
+  width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #09090b;
+  margin-bottom: 14px;
+}
+
+.herbs-banner-img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+
+.herbs-bottom-copy {
+  color: #09090b;
+  text-align: center;
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1.32;
+  margin-bottom: 14px;
+}
+.after-herbs-media {
+  width: 100%;
+  background: #09090b;
+  padding: 12px;
+  overflow: hidden;
+}
+
+.after-herbs-img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 2px solid rgba(250, 204, 21, 0.45);
+}
+.cod-form-wrap {
+  background: #facc15;
+  padding: 16px 12px 24px;
+  scroll-margin-top: 56px;
+}
+
+.cod-form-card {
+  background: #18181b;
+  border: 3px solid #d97706;
+  border-radius: 18px;
+  padding: 20px 16px;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.22);
+}
+
+.cod-field {
+  margin-bottom: 16px;
+}
+
+.cod-field label {
+  display: block;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.cod-field label span {
+  color: #ef4444;
+}
+
+.cod-field input {
+  width: 100%;
+  height: 54px;
+  padding: 0 14px;
+  background: #ffffff;
+  color: #111827;
+  border: none;
+  border-radius: 8px;
+  font-size: 17px;
+  font-weight: 600;
+  outline: none;
+}
+
+.cod-field input::placeholder {
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.cod-phone-group {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+}
+
+.cod-country {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 14px;
+  height: 54px;
+  background: #f3f4f6;
+  color: #111827;
+  font-size: 17px;
+  font-weight: 800;
+  border-radius: 8px;
+  white-space: nowrap;
+}
+
+.cod-phone-group input {
+  flex: 1;
+  min-width: 0;
+}
+
+.cod-submit-btn {
+  width: 100%;
+  margin-top: 6px;
+  padding: 15px 18px;
+  border: none;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #f59e0b 0%, #b45309 100%);
+  color: #ffffff;
+  font-size: 19px;
+  font-weight: 900;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+}
+.customer-reviews-section {
+  background: #facc15;
+  padding: 18px 12px 20px;
+}
+
+.reviews-heading {
+  color: #dc2626;
+  text-align: center;
+  font-size: 32px;
+  font-weight: 900;
+  line-height: 1.18;
+  margin-bottom: 16px;
+}
+
+.reviews-italic {
+  font-style: italic;
+}
+
+.review-post-card {
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.review-post-header {
+  background: #18181b;
+  color: #ffffff;
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.review-author-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.review-avatar {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #facc15;
+  background: #27272a;
+}
+
+.review-author-name {
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.review-author-date {
+  font-size: 12px;
+  color: #d4d4d8;
+  letter-spacing: 0.4px;
+  margin-top: 2px;
+}
+
+.review-social-badge {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #18181b;
+  font-weight: 900;
+  font-size: 19px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.review-post-text {
+  color: #111827;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.42;
+  padding: 14px 14px 12px;
+}
+
+.review-post-media {
+  position: relative;
+  width: 100%;
+  background: #09090b;
+}
+
+.review-post-img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.review-call-overlay {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 14px;
+  width: auto;
+  margin: 0;
+  z-index: 2;
+}
+.fixed-call-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 52px; /* ORDER NOW bar ke just upar; bar ki height alag ho to adjust karo */
+  z-index: 999;
+  background: #facc15;
+  padding: 6px 10px;
+  box-shadow: 0 -3px 12px rgba(0, 0, 0, 0.35);
+}
+
+.fixed-call-btn {
+  display: block;
+  width: 100%;
+  background: linear-gradient(180deg, #fde047 0%, #f59e0b 100%);
+  color: #09090b;
+  border: 3px solid #dc2626;
+  border-radius: 14px;
+  padding: 9px 14px;
+  font-size: 22px;
+  font-weight: 900;
+  text-align: center;
+  text-decoration: none;
+  box-shadow: 0 4px 0 #991b1b;
+  animation: callPulse 1.4s ease-in-out infinite;
+  transform-origin: center;
+}
+
+@keyframes callPulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.03);
+  }
+}
+    
+ .sticky-bottom {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 998;
+  background: #facc15;
+  padding: 5px 10px;
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.25);
+}
+
+.sticky-bottom a {
+  position: relative;
+  overflow: hidden;
+  display: block;
+  width: 100%;
+  background: linear-gradient(180deg, #fde047 0%, #f59e0b 100%);
+  color: #09090b;
+  border: 2px solid #09090b;
+  border-radius: 10px;
+  padding: 9px 12px;
+  font-size: 16px;
+  font-weight: 900;
+  text-align: center;
+  text-decoration: none;
+  animation: orderPulse 1.6s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.sticky-bottom a::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.55),
+    transparent
+  );
+  animation: orderShine 2.4s ease-in-out infinite;
+}
+
+@keyframes orderPulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.025);
+  }
+}
+
+@keyframes orderShine {
+  0% {
+    left: -120%;
+  }
+  60%, 100% {
+    left: 140%;
+  }
+}
+
+
+    
+  
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <img src="pro.jpg" alt="Product Banner" class="product-hero" />
+
+<div class="after-hero">
+  <a href="#order-form" class="pulse-order-btn">अभी ऑर्डर करें →</a>
+
+  <p class="hero-subtext">
+    एक पुरुष के जीवन का सबसे कठिन समय तब होता है, जब वह अपनी मर्दाना ताकत को खो देता हैं.
+    अपनी महिला पार्टनर को संतुष्ट नहीं कर पाता हैं.
+  </p>
+</div>
+    
+<div class="mobile-fit-media">
+  <img src="gif1.webp" alt="Wellness Banner" />
+</div>
+
+   <section class="checklist-section">
+  <div class="checklist-item">
+    <span class="tick-circle">✓</span>
+    <span class="tick-label">स्तंभन दोष को ठीक करना चाहते हैं?</span>
+  </div>
+
+  <div class="checklist-item">
+    <span class="tick-circle">✓</span>
+    <span class="tick-label">मर्दाना शक्ति को बढ़ाना चाहते हैं?</span>
+  </div>
+
+  <div class="checklist-item">
+    <span class="tick-circle">✓</span>
+    <span class="tick-label">देर तक प्रदर्शन करना चाहते हैं?</span>
+  </div>
+
+  <div class="checklist-item">
+    <span class="tick-circle">✓</span>
+    <span class="tick-label">अपने लिंग को लम्बा करना चाहते हैं?</span>
+  </div>
+
+  <div class="checklist-item">
+    <span class="tick-circle">✓</span>
+    <span class="tick-label">शुक्राणुओं की संख्या बढ़ाना चाहते हैं?</span>
+  </div>
+
+  <div class="checklist-item">
+    <span class="tick-circle">✓</span>
+    <span class="tick-label">शारीरिक कमजोरी को जड़ से ठीक करना चाहते हैं?</span>
+  </div>
+</section>
+
+    <section class="ing-showcase">
+  <h2 class="ing-heading">Key Ayurvedic Ingredients</h2>
+
+  <div class="ing-card">
+    <img src="gokhru.webp" alt="गोखरू" class="ing-thumb" />
+    <div class="ing-body">
+      <div class="ing-top">
+        <span class="gokhru.webp">गोखरू</span>
+        <span class="ing-tag">Vitality</span>
+      </div>
+      <p class="ing-desc">मजबूती, स्टैमिना और नेचुरल ड्राइव को सपोर्ट करने में सहायक।</p>
+    </div>
+  </div>
+
+  <div class="ing-card">
+    <img src="safed musli.jpg" alt="सफ़ेद मूसली" class="ing-thumb" />
+    <div class="ing-body">
+      <div class="ing-top">
+        <span class="ing-name">सफ़ेद मूसली</span>
+        <span class="ing-tag">Endurance</span>
+      </div>
+      <p class="ing-desc">थकान कम करने और लंबे समय तक परफॉर्मेंस बनाए रखने में मददगार।</p>
+    </div>
+  </div>
+
+  <div class="ing-card">
+    <img src="abharak.webp" alt="अभ्रक भस्म" class="ing-thumb" />
+    <div class="ing-body">
+      <div class="ing-top">
+        <span class="ing-name">अभ्रक भस्म</span>
+        <span class="ing-tag">Strength</span>
+      </div>
+      <p class="ing-desc">पारंपरिक रसायन blend जो शरीर की ऊर्जा और रिवाइटलाइज़ेशन में काम आता है।</p>
+    </div>
+  </div>
+
+  <div class="ing-card">
+    <img src="asgandaha.png" alt="अश्वगंधा" class="ing-thumb" />
+    <div class="ing-body">
+      <div class="ing-top">
+        <span class="ing-name">अश्वगंधा</span>
+        <span class="ing-tag">Balance</span>
+      </div>
+      <p class="ing-desc">स्ट्रेस कम करने, फोकस और हेल्दी हार्मोनल सपोर्ट के लिए जाना जाता है।</p>
+    </div>
+  </div>
+
+  <div class="ing-card">
+    <img src="shila.png" alt="शिलाजीत" class="ing-thumb" />
+    <div class="ing-body">
+      <div class="ing-top">
+        <span class="ing-name">शिलाजीत</span>
+        <span class="ing-tag">Recovery</span>
+      </div>
+      <p class="ing-desc">सेलुलर एनर्जी और डेली रिकवरी को बूस्ट करने वाला क्लासिक मिनरल रेज़िन।</p>
+    </div>
+  </div>
+</section>
+    <section class="story-blocks">
+  <div class="story-card">
+    <h3 class="story-title">जोश और उत्तेजना का संचार करें</h3>
+    <img src="gif3.webp" alt="Energy and Vitality" class="story-img" />
+  </div>
+
+  <div class="story-card">
+    <h3 class="story-title">बिस्तर पर देर तक टिकाएं</h3>
+    <img src="1-1.webp" alt="Stamina and Endurance" class="story-img" />
+  </div>
+</section>
+
+   <div class="story-card">
+    <h3 class="story-title">आत्मविश्वास और जोश को वापस लाएं</h3>
+    <img src="gif 2.webp" alt="Confidence and Vitality" class="story-img" />
+  </div>
+
+  <div class="story-card">
+    <h3 class="story-title">लगातार बेहतर परफॉर्मेंस पाएं</h3>
+    <img src="product pic .jpg" alt="Consistent Performance" class="story-img" />
+  </div>
+
+<section class="women-expect-section">
+  <div class="power-10x">10x Power</div>
+  <div class="expect-pill">आखिर क्या चाहती हैं महिलाएं?</div>
+
+  <div class="expect-list">
+    <div class="expect-row">
+      <span class="expect-icon">★</span>
+      <span class="expect-text">मजबूत स्टैमिना और आत्मविश्वास</span>
+    </div>
+    <div class="expect-row">
+      <span class="expect-icon">⚡</span>
+      <span class="expect-text">देर तक चलने वाला परफॉर्मेंस</span>
+    </div>
+    <div class="expect-row">
+      <span class="expect-icon">♥</span>
+      <span class="expect-text">दमदार पार्टनर जो उन्हें संतुष्ट रखे</span>
+    </div>
+  </div>
+
+  <div class="research-wrap">
+    <div class="research-box">
+      एक रिसर्च के अनुसार Poshaan Veda™ के इस्तेमाल से पुरुषों की स्टैमिना और परफॉर्मेंस से जुड़ी समस्याओं में सुधार देखा जाता है.
+    </div>
+
+    <h2 class="benefits-heading">
+      <span class="benefits-italic">Men Power</span> Poshaan Veda के फायदे
+    </h2>
+  </div>
+</section>
+    <section class="formula-benefits">
+  <h2 class="formula-benefits-title">
+    
+  </h2>
+
+  <ul class="formula-benefits-list">
+    <li class="formula-benefit-item">
+      <span class="formula-check">✓</span>
+      <span>यौन शक्ति बढ़ाएं</span>
+    </li>
+    <li class="formula-benefit-item">
+      <span class="formula-check">✓</span>
+      <span>टेस्टोस्टेरोन का स्तर बढ़ाएं</span>
+    </li>
+    <li class="formula-benefit-item">
+      <span class="formula-check">✓</span>
+      <span>शुक्राणुओं की संख्या बढ़ाएं</span>
+    </li>
+    <li class="formula-benefit-item">
+      <span class="formula-check">✓</span>
+      <span>चिंता और तनाव में कमी लाएं</span>
+    </li>
+    <li class="formula-benefit-item">
+      <span class="formula-check">✓</span>
+      <span>परफॉर्मेंस और स्टैमिना को बेहतर बनाएं</span>
+    </li>
+    <li class="formula-benefit-item">
+      <span class="formula-check">✓</span>
+      <span>मजबूती और आत्मविश्वास बढ़ाएं</span>
+    </li>
+    <li class="formula-benefit-item">
+      <span class="formula-check">✓</span>
+      <span>अगली पारी के लिए तुरंत तैयार करें</span>
+    </li>
+  </ul>
+</section>
+
+    <div class="after-benefits-media">
+  <img src="10 day dilevry .png" alt="Ayurvedic Formula Banner" class="after-benefits-img" />
+</div>
+
+<section class="herbs-callout-section">
+  <h2 class="herbs-black-pill">
+    आपको चाहिए कुछ ऐसी प्राकृतिक जड़ी बूटियां जो
+  </h2>
+
+  <div class="herbs-banner-box">
+    <img src="pro.jpg" alt="Premium Quality Ingredients" class="herbs-banner-img" />
+  </div>
+
+  <p class="herbs-bottom-copy">
+    Advance Formula कमजोरी को दूर करने में सहायक है। जोश, स्टैमिना और डेली एनर्जी को सपोर्ट करता है, जिससे रोज़मर्रा की परफॉर्मेंस और आत्मविश्वास दोनों बेहतर महसूस होते हैं।
+  </p>
+
+ <div class="after-herbs-media">
+  <img src="product 2.jpg" alt="Wellness Banner" class="after-herbs-img" />
+</div>
+  
+  <div class="tag-10x">10x Power</div>
+  
+</section>
+    
+ <section class="cod-form-wrap" id="order-form">
+  <form class="cod-form-card" id="codOrderForm">
+    <div class="cod-field">
+      <label for="fullName">Full Name <span>*</span></label>
+      <input id="fullName" type="text" required placeholder="अपना पूरा नाम लिखे" />
+    </div>
+
+    <div class="cod-field">
+      <label for="yourAge">Your Age <span>*</span></label>
+      <input id="yourAge" type="number" min="18" max="99" required placeholder="अपना उम्र डालें" />
+    </div>
+
+    <div class="cod-field">
+      <label for="yourWeight">Your Weight <span>*</span></label>
+      <input id="yourWeight" type="number" min="30" max="200" required placeholder="अपना वजन डालें" />
+    </div>
+
+    <div class="cod-field">
+      <label for="phoneNumber">Phone Number <span>*</span></label>
+      <div class="cod-phone-group">
+        <span class="cod-country">🇮🇳 +91</span>
+        <input id="phoneNumber" type="tel" pattern="[0-9]{10}" maxlength="10" required placeholder="10 अंकों का मोबाइल नंबर दर्ज करें" />
+      </div>
+    </div>
+
+    <div class="cod-field">
+      <label for="streetAddress">Street Address <span>*</span></label>
+      <input id="streetAddress" type="text" required placeholder="अपना पूरा पता भरिये" />
+    </div>
+
+    <div class="cod-field">
+      <label for="zipCode">Zip/Postal Code <span>*</span></label>
+      <input id="zipCode" type="tel" pattern="[0-9]{6}" maxlength="6" required placeholder="पिन कोड लिखिए" />
+    </div>
+
+    <button type="submit" class="cod-submit-btn">ORDER NOW</button>
+  </form>
+</section>
+
+  <section class="customer-reviews-section">
+<h2 class="reviews-heading">
+    क्या कहते है कस्टमर<br />
+    <span class="reviews-italic">Poshaan Veda™</span> के बारे में
+  </h2>
+
+  <article class="review-post-card">
+    <div class="review-post-header">
+      <div class="review-author-wrap">
+        <img src="rev1.webp" alt="Reviewer" class="review-avatar" />
+        <div class="review-author-meta">
+          <div class="review-author-name">Hemraj Prasad</div>
+          <div class="review-author-date">MAY 02 2024</div>
+        </div>
+      </div>
+      <span class="review-social-badge" aria-hidden="true">f</span>
+    </div>
+
+    <p class="review-post-text">
+      यदि आप बेहतर स्टैमिना और आत्मविश्वास चाहते हैं, तो Poshaan Veda™ काफी असरदार है! नियमित इस्तेमाल से एनर्जी और रूटीन परफॉर्मेंस में अच्छा फर्क दिखा।
+    </p>
+
+    <div class="review-post-media">
+      <img src="rev11.jpg" alt="Customer feedback photo" class="review-post-img" />
+
+    </div>
+  </article>
+</section>
+    
+<section class="customer-reviews-section">
+  <article class="review-post-card">
+    <div class="review-post-header">
+      <div class="review-author-wrap">
+        <img src="rev2.webp" alt="Reviewer" class="review-avatar" />
+        <div class="review-author-meta">
+          <div class="review-author-name">Hemraj Prasad</div>
+          <div class="review-author-date">MAY 02 2024</div>
+        </div>
+      </div>
+      <span class="review-social-badge" aria-hidden="true">f</span>
+    </div>
+
+    <p class="review-post-text">
+      यदि आप बेहतर स्टैमिना और आत्मविश्वास चाहते हैं, तो Poshaan Veda™ काफी असरदार है! नियमित इस्तेमाल से एनर्जी और रूटीन परफॉर्मेंस में अच्छा फर्क दिखा।
+    </p>
+
+    <div class="review-post-media">
+      <img src="rev22.jpg" alt="Customer feedback photo" class="review-post-img" />
+
+    </div>
+  </article>
+</section>    
+
+<section class="customer-reviews-section">
+  <article class="review-post-card">
+    <div class="review-post-header">
+      <div class="review-author-wrap">
+        <img src="rev3.webp" alt="Reviewer" class="review-avatar" />
+        <div class="review-author-meta">
+          <div class="review-author-name">Hemraj Prasad</div>
+          <div class="review-author-date">MAY 02 2024</div>
+        </div>
+      </div>
+      <span class="review-social-badge" aria-hidden="true">f</span>
+    </div>
+
+    <p class="review-post-text">
+      यदि आप बेहतर स्टैमिना और आत्मविश्वास चाहते हैं, तो Poshaan Veda™ काफी असरदार है! नियमित इस्तेमाल से एनर्जी और रूटीन परफॉर्मेंस में अच्छा फर्क दिखा।
+    </p>
+
+    <div class="review-post-media">
+      <img src="rev33.jpg" alt="Customer feedback photo" class="review-post-img" />
+
+    </div>
+  </article>
+</section>    
+<footer class="site-footer-disclaimer">
+  
+</footer>
+
+
+    <div class="footer-meta">
+      Disclaimer: These statements have not been evaluated by regulatory authorities. This product is not intended to diagnose, treat, cure, or prevent any disease.
+          
+      © 2026 COPYRIGHT. ALL RIGHTS RESERVED.<br />
+      PRIVACY POLICY | TERMS & CONDITION
+    </div>
+  </main>
+
+<div class="fixed-call-bar">
+  <a href="tel:7011454847" class="fixed-call-btn">📞 7011454847</a>
+</div>
+
+  <div class="sticky-bottom"><a href="#order-form">ORDER NOW</a></div>
+
+  <script>
+    // Google Sheet Link (sirf yaad ke liye):
+// https://docs.google.com/spreadsheets/d/1GihxHlayhyJ_j0JQUkhP-yCuYKXBxJq3MewjZqnSIZw/edit?usp=sharing
+const SHEET_URL = "https://script.google.com/macros/s/AKfycbyLLYgz0XdQpxJjrfcqCJc6NWuQPEtjZABYjf27hrvEfw3-hr8Vt4XJZ9dwNGqDFQaPLA/exec";
+
+document.getElementById("orderForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const rawPhone = document.getElementById("phone").value.trim();
+  const data = {
+    dateTime: new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" }),
+    fullName: document.getElementById("name").value.trim(),
+    phone: "'+91 " + rawPhone,
+    address: document.getElementById("address").value.trim(),
+    pincode: document.getElementById("pincode").value.trim(),
+    price: "2490"
+  };
+
+  try {
+    await fetch(SHEET_URL, {
+      method: "POST",
+      mode: "no-cors",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(data)
+    });
+
+    if (typeof fbq === "function") {
+      fbq("track", "Lead", {
+        value: 2490,
+        currency: "INR"
+      });
+    }
+  } catch (_) {}
+
+  location.href = "thanks.html";
+});
+  </script>
+</body>
+</html>
