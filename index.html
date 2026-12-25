@@ -1185,36 +1185,36 @@ fbq('track', 'PageView');
 // https://docs.google.com/spreadsheets/d/1GihxHlayhyJ_j0JQUkhP-yCuYKXBxJq3MewjZqnSIZw/edit?usp=sharing
 const SHEET_URL = "https://script.google.com/macros/s/AKfycbyLLYgz0XdQpxJjrfcqCJc6NWuQPEtjZABYjf27hrvEfw3-hr8Vt4XJZ9dwNGqDFQaPLA/exec";
 
-document.getElementById("orderForm").addEventListener("submit", async (e) => {
-  e.preventDefault();
-  const rawPhone = document.getElementById("phone").value.trim();
-  const data = {
-    dateTime: new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" }),
-    fullName: document.getElementById("name").value.trim(),
-    phone: "'+91 " + rawPhone,
-    address: document.getElementById("address").value.trim(),
-    pincode: document.getElementById("pincode").value.trim(),
-    price: "2490"
-  };
+const form = document.getElementById("orderForm");
+if (form) {
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const rawPhone = (document.getElementById("phone")?.value || "").trim();
+    const data = {
+      dateTime: new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" }),
+      fullName: (document.getElementById("name")?.value || "").trim(),
+      phone: "'+91 " + rawPhone,
+      address: (document.getElementById("address")?.value || "").trim(),
+      pincode: (document.getElementById("pincode")?.value || "").trim(),
+      price: "2490"
+    };
 
-  try {
-    await fetch(SHEET_URL, {
-      method: "POST",
-      mode: "no-cors",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(data)
-    });
-
-    if (typeof fbq === "function") {
-      fbq("track", "Lead", {
-        value: 2490,
-        currency: "INR"
+    try {
+      await fetch(SHEET_URL, {
+        method: "POST",
+        mode: "no-cors",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data)
       });
-    }
-  } catch (_) {}
 
-  location.href = "thanks.html";
-});
+      if (typeof fbq === "function") {
+        fbq("track", "Lead", { value: 2490, currency: "INR" });
+      }
+    } catch (_) {} finally {
+      window.location.href = "thanks.html";
+    }
+  });
+}
   </script>
 </body>
 </html>
